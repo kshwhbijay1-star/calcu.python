@@ -92,8 +92,13 @@ btn_clr.grid(row=4, column=0)
 btn_0 = Button(root, text='0', bg='blue', fg='white',height=2, width=5, font=('verdana', 14, 'bold'), command=lambda:get_digit(0))
 btn_0.grid(row=4, column=1)
 
+<<<<<<< HEAD
 btn_equal = Button(root, text='=', bg='blue', fg='white',height=2, width=5, font=('verdana', 14, 'bold'), command=get_result)
 btn_equal.grid(row=4, column=2)
+=======
+btn_eql = Button(root, text='=', bg='blue', fg='white',height=2, width=5, font=('verdana', 14, 'bold'), command=get_result)
+btn_eql.grid(row=4, column=2)
+>>>>>>> 7f38547e874c4cc1c154d3b22b96b70ab8ed69f4
 
 btn_div = Button(root, text='/', bg='blue', fg='white',height=2, width=5, font=('verdana', 14, 'bold'), command=lambda:get_oper('/'))
 btn_div.grid(row=4, column=3)
